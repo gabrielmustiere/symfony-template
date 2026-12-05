@@ -10,7 +10,7 @@
                 Tableau de bord{% if app.user %} · <span class="text-violet-600 dark:text-violet-400">{{ app.user.userIdentifier|split('@')[0] }}</span>{% endif %}
             </h1>
             <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">
-                Template Symfony 8 avec Flowbite 4, Tailwind CSS 4, Stimulus et Symfony UX.
+                Template Symfony 8 avec Tailwind CSS 4, Stimulus et Symfony UX.
             </p>
         </div>
         <div class="flex flex-wrap gap-2">
@@ -62,15 +62,14 @@
         <div class="rounded-lg border border-gray-200 bg-white p-6 lg:col-span-2 dark:border-gray-700 dark:bg-gray-800">
             <div class="mb-4 flex items-center justify-between">
                 <h2 class="font-display text-lg font-semibold text-gray-900 dark:text-white">Stack technique</h2>
-                <span class="rounded-full bg-violet-50 px-2 py-0.5 text-xs font-medium text-violet-700 dark:bg-violet-500/10 dark:text-violet-300">v1.5</span>
+                <span class="rounded-full bg-violet-50 px-2 py-0.5 text-xs font-medium text-violet-700 dark:bg-violet-500/10 dark:text-violet-300">v1.9.1</span>
             </div>
             <ul class="divide-y divide-gray-100 dark:divide-gray-700">
                 {% set stack = [
                     { name: 'PHP', version: '8.5+', desc: 'strict_types, typed properties, readonly classes', icon: 'tabler:brand-php' },
-                    { name: 'Symfony', version: '8.0', desc: 'Framework HTTP + Messenger (Doctrine transport)', icon: 'tabler:brand-symfony' },
+                    { name: 'Symfony', version: '8.2', desc: 'Framework HTTP + Messenger (Doctrine transport)', icon: 'tabler:brand-symfony' },
                     { name: 'Doctrine + SQLite', version: 'var/data.db', desc: 'ORM + base embarquée (zéro infra)', icon: 'tabler:database' },
                     { name: 'Tailwind CSS', version: '4.3', desc: '@source AssetMapper · variables @theme', icon: 'tabler:brand-tailwind' },
-                    { name: 'Flowbite', version: '4.0', desc: 'Composants UI · drawer · dropdown · toast', icon: 'tabler:components' },
                     { name: 'Stimulus + Turbo', version: 'Symfony UX', desc: 'Live components, hotwire-style', icon: 'tabler:bolt' }
                 ] %}
                 {% for item in stack %}

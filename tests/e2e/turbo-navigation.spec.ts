@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
-// Flowbite doit rester fonctionnel après une navigation Turbo (ici la redirection qui suit la connexion).
-test('Flowbite dropdown works after a Turbo navigation', async ({ page }) => {
+// Les contrôleurs Stimulus doivent rester fonctionnels après une navigation Turbo (ici la redirection qui suit la connexion).
+test('user menu dropdown works after a Turbo navigation', async ({ page }) => {
   await page.goto('/login');
   await page.fill('input[name="_username"]', 'admin@example.com');
   await page.fill('input[name="_password"]', 'password');

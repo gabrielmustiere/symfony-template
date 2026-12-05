@@ -1,6 +1,6 @@
 # ADR-0001 — Stack front du template : Paper + Tailwind 4 + Flowbite 4 + UX Toolkit
 
-- **Statut** : accepted
+- **Statut** : superseded by ADR-0002
 - **Date** : 2026-05-26
 - **Déciders** : @gabrielmustiere
 - **Story liée** : —
@@ -74,6 +74,7 @@ Le coût accepté — empilement de 4 dépendances + dépendance à Flowbite (pr
 
 ## Links
 
+- Superseded par : ADR-0002 (`docs/adr/0002-retrait-flowbite.md`) — retrait de Flowbite
 - Commit fondateur : `fc0b0ef` — "feat(template): adopter le design system Paper avec intégration Flowbite"
 - Design system : `DESIGN.md` (front-matter Paper)
 - Theming : `assets/styles/app.css` (variables `@theme` + mode sombre via `.dark`)

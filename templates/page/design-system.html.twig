@@ -1,6 +1,6 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Design System · Flowbite 4{% endblock %}
+{% block title %}Design System{% endblock %}
 
 {% block body %}
 
@@ -8,10 +8,10 @@
     <div class="mb-8">
         <h1 class="font-display text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl">
             Design System
-            <span class="ml-2 inline-flex items-center rounded-full bg-violet-50 px-2.5 py-0.5 text-sm font-medium text-violet-700 dark:bg-violet-900/30 dark:text-violet-300">Flowbite 4</span>
+            <span class="ml-2 inline-flex items-center rounded-full bg-violet-50 px-2.5 py-0.5 text-sm font-medium text-violet-700 dark:bg-violet-900/30 dark:text-violet-300">Tailwind CSS 4</span>
         </h1>
         <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">
-            Inventaire des composants UX Toolkit — kit Flowbite 4.
+            Inventaire des composants UX Toolkit.
         </p>
     </div>
 
@@ -69,7 +69,7 @@
             <div class="max-w-2xl">
                 <twig:Alert variant="success" border="accent">
                     <twig:block name="icon">
-                        <twig:ux:icon name="flowbite:check-circle-outline" class="shrink-0" aria-hidden="true"/>
+                        <twig:ux:icon name="tabler:circle-check" class="shrink-0" aria-hidden="true"/>
                     </twig:block>
                     <twig:Alert:Title>Mise à jour disponible</twig:Alert:Title>
                     <twig:Alert:Description>Une nouvelle version est disponible. Mettez à jour maintenant.</twig:Alert:Description>
@@ -118,15 +118,15 @@
                 <p class="mb-3 text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">Avec icône + bordure</p>
                 <div class="flex flex-wrap gap-2">
                     <twig:Badge variant="brand" border="bordered">
-                        <twig:ux:icon name="flowbite:clock-outline" class="h-3 w-3 me-1" aria-hidden="true"/>
+                        <twig:ux:icon name="tabler:clock" class="h-3 w-3 me-1" aria-hidden="true"/>
                         Il y a 2 min
                     </twig:Badge>
                     <twig:Badge variant="success" border="bordered">
-                        <twig:ux:icon name="flowbite:check-circle-outline" class="h-3 w-3 me-1" aria-hidden="true"/>
+                        <twig:ux:icon name="tabler:circle-check" class="h-3 w-3 me-1" aria-hidden="true"/>
                         Validé
                     </twig:Badge>
                     <twig:Badge variant="danger" border="bordered">
-                        <twig:ux:icon name="flowbite:close-circle-outline" class="h-3 w-3 me-1" aria-hidden="true"/>
+                        <twig:ux:icon name="tabler:circle-x" class="h-3 w-3 me-1" aria-hidden="true"/>
                         Rejeté
                     </twig:Badge>
                 </div>
@@ -185,12 +185,12 @@
                 <p class="mb-3 text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">Avec icône</p>
                 <div class="flex flex-wrap gap-2">
                     <twig:Button>
-                        <twig:ux:icon name="flowbite:cart-outline" class="w-4 h-4 me-1.5 -ms-0.5" aria-hidden="true"/>
+                        <twig:ux:icon name="tabler:shopping-cart" class="w-4 h-4 me-1.5 -ms-0.5" aria-hidden="true"/>
                         Acheter
                     </twig:Button>
                     <twig:Button variant="secondary">
                         Continuer
-                        <twig:ux:icon name="flowbite:arrow-right-outline" class="w-4 h-4 ms-1.5 -me-0.5" aria-hidden="true"/>
+                        <twig:ux:icon name="tabler:arrow-right" class="w-4 h-4 ms-1.5 -me-0.5" aria-hidden="true"/>
                     </twig:Button>
                 </div>
             </div>
@@ -601,7 +601,7 @@
                 <twig:Table>
                     <twig:Table:Caption>
                         Nos produits
-                        <p class="mt-1.5 text-sm font-normal text-body">Liste d'exemple de produits avec une table Flowbite.</p>
+                        <p class="mt-1.5 text-sm font-normal text-body">Liste d'exemple de produits avec une table.</p>
                     </twig:Table:Caption>
                     <twig:Table:Header class="border-t">
                         <twig:Table:Row>

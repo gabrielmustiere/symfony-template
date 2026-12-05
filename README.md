@@ -1,21 +1,21 @@
 # Symfony Template
 
 [![PHP Version](https://img.shields.io/badge/php-%3E%3D8.5-blue.svg)](https://www.php.net/)
-[![Symfony Version](https://img.shields.io/badge/symfony-8.1-black.svg)](https://symfony.com/)
+[![Symfony Version](https://img.shields.io/badge/symfony-8.2-black.svg)](https://symfony.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Squelette d'application Symfony pré-configuré avec les outils modernes de développement : design system "Paper" (Tailwind CSS 4 + Flowbite 4 + UX Toolkit), authentification, tests E2E Playwright, qualité de code (Mago + PHP Insights), et intégration MCP pour l'assistance IA.
+Squelette d'application Symfony pré-configuré avec les outils modernes de développement : design system "Paper" (Tailwind CSS 4 + UX Toolkit), authentification, tests E2E Playwright, qualité de code (Mago + PHP Insights), et intégration MCP pour l'assistance IA.
 
 ## Stack
 
-- **Framework** : Symfony 8.1 / PHP 8.5+
+- **Framework** : Symfony 8.2 / PHP 8.5+
 - **Serveur local** : Symfony CLI (proxy HTTPS `*.wip`)
 - **Base de données** : SQLite (fichier local, zéro infra)
-- **Design system** : "Paper" (voir [`DESIGN.md`](DESIGN.md)) — Tailwind CSS 4.3, Flowbite 4 (drawer, toasts, datepicker), Symfony UX Toolkit (`<twig:Button>`, `tailwind_merge`)
+- **Design system** : "Paper" (voir [`DESIGN.md`](DESIGN.md)) — Tailwind CSS 4.3, Symfony UX Toolkit (`<twig:Button>`, `tailwind_merge`)
 - **Assets** : Tailwind CSS 4 + Symfony UX (Stimulus, Icons, Live Component, Turbo)
 - **E-mails** : Mailpit pour la capture en développement
 - **Auth** : Authentification par formulaire (email/password)
-- **Tests** : PHPUnit 13 (Unit + Functional) + Playwright 1.63 (E2E)
+- **Tests** : PHPUnit 13 (Unit + Functional) + Playwright 1.65 (E2E)
 - **Qualité** : Mago (formatage, lint, analyse statique, règles d'architecture) + PHP Insights
 - **Async** : Symfony Messenger (transport Doctrine)
 - **AI** : Symfony AI Mate (CLI) + serveurs MCP intégrés (Playwright, Chrome DevTools)
@@ -85,10 +85,10 @@ Toutes les opérations courantes passent par `make`. Lancez `make help` pour la 
 
 Le template embarque le design system **"Paper"** — tokens (couleurs, typographies Roboto/Montserrat/PT Mono, radius, spacing) documentés dans [`DESIGN.md`](DESIGN.md), variables `@theme` exposées dans `assets/styles/app.css`.
 
-Stack front retenue (voir [`docs/adr/0001-stack-front-paper-flowbite-ux-toolkit.md`](docs/adr/0001-stack-front-paper-flowbite-ux-toolkit.md)) :
+Stack front retenue (voir [`docs/adr/0002-retrait-flowbite.md`](docs/adr/0002-retrait-flowbite.md), qui remplace l'ADR-0001) :
 
 - **Tailwind CSS 4** comme moteur utilitaire.
-- **Flowbite 4** pour les composants interactifs (drawer sidebar, toasts flash, datepicker).
+- **Stimulus** pour les interactions (contrôleurs `drawer`, `dropdown`, `modal`, `tabs`, `flash-messages` dans `assets/controllers/`).
 - **Symfony UX Toolkit** + `tales-from-a-dev/twig-tailwind-extra` pour composer des composants Twig avec variants (`html_cva`) et fusion intelligente (`tailwind_merge`).
 
 Exemple : le composant `<twig:Button>` (`templates/components/Button.html.twig`) expose des variants `brand`, `secondary`, `outline`, `ghost`…, des tailles et formes, et fusionne proprement les classes utilitaires.

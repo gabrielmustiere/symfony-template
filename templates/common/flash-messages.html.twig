@@ -13,7 +13,7 @@
             {% for message in messages %}
                 {% set style = flash_styles[type] ?? flash_styles['info'] %}
 
-                {# Flowbite-style toast #}
+                {# Toast #}
                 <div data-controller="flash-messages"
                      data-flash-messages-type-value="{{ type }}"
                      data-flash-messages-auto-close-value="true"

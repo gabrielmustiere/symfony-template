@@ -55,7 +55,7 @@ Pour le multi-étapes : suivre le pipeline forge — 0 décor, 1 cadrage (pitch 
 
 ## Stack
 
-- PHP 8.5+ (`declare(strict_types=1)` partout), SQLite (`var/data.db`), Symfony 8.1, Symfony Messenger (Doctrine)
+- PHP 8.5+ (`declare(strict_types=1)` partout), SQLite (`var/data.db`), Symfony 8.2, Symfony Messenger (Doctrine)
 - Frontend : Tailwind CSS 4, Stimulus, Symfony UX (Live Components, Turbo, Icons)
 - Tests : PHPUnit 13 + Playwright (E2E)
 - Qualité : Mago (formatage, lint, analyse statique, `guard` pour les règles d'architecture ; config `mago.toml`) + PHP Insights (`tools/phpinsights`, style délégué à Mago)

@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-// Le contrôleur Stimulus du modal ne doit pas entrer en conflit avec le JS de Flowbite (attribut data-modal-target).
+// Le contrôleur Stimulus du modal ouvre et ferme la boîte de dialogue sans erreur JS.
 test('modal opens and closes without JS errors', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.message));
