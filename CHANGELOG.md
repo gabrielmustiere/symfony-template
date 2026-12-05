@@ -10,6 +10,19 @@ Chaque version porte un **titre** et distingue les **évolutions fonctionnelles*
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-05 — Symfony 8.2 & retrait de Flowbite
+
+### ✨ Fonctionnel
+- **Menu latéral et menus déroulants sur Stimulus** — le tiroir mobile, les notifications et le menu utilisateur se ferment au clic à l'extérieur et avec Échap.
+- **Version affichée à jour** — le badge de la page d'accueil indique la version courante (il restait à v1.5).
+
+### 🔧 Technique
+- **Flowbite retiré** — paquet npm, entrées importmap (`@popperjs/core`, `flowbite-datepicker`) et `tales-from-a-dev/flowbite-bundle` supprimés ; la pile front se réduit à Tailwind CSS 4, Symfony UX Toolkit et Stimulus (ADR-0002, qui remplace l'ADR-0001).
+- **Contrôleurs Stimulus `drawer` et `dropdown`** — nouveaux, couverts par `tests/e2e/drawer-dropdown.spec.ts`. Le contrôleur `flowbite-modal` devient `modal` et les icônes `flowbite:*` passent à `tabler:*`.
+- **Symfony 8.1 → 8.2** — avec Symfony UX 3.8, Doctrine ORM 3.8 / DBAL 4.6, Twig 3.31, PHPUnit 13.5, Mago 1.64, PHP Insights 2.15.1, Playwright 1.65 et Tailwind CSS 4.3.5.
+- **Recettes Flex à jour** — les 21 recettes en attente sont appliquées. Configuration des composants déplacée sous leur propre clé racine (`messenger:`, `mailer:`, `cache:`…), transport `failed` de Messenger signé (`sign: true`), `user_checker_on_refresh` activé sur le pare-feu, `config/schema.json` ajouté.
+- **Jetons CSRF répartis** — `csrf.yaml` devient `form.yaml` (jeton `submit`) ; `csrf_protection.yaml` porte `authenticate`, `logout` et `switch_user`.
+
 ## [1.9.1] - 2026-11-02 — Pipeline forge documenté
 
 ### 🔧 Technique
@@ -227,7 +240,8 @@ Chaque version porte un **titre** et distingue les **évolutions fonctionnelles*
 - Frontend Tailwind CSS avec Symfony UX (Stimulus, AssetMapper).
 - Automatisation via Symfony CLI (watch Tailwind, services Docker).
 
-[Unreleased]: https://github.com/gabrielmustiere/symfony-template/compare/v1.9.1...HEAD
+[Unreleased]: https://github.com/gabrielmustiere/symfony-template/compare/v1.10.0...HEAD
+[1.10.0]: https://github.com/gabrielmustiere/symfony-template/compare/v1.9.1...v1.10.0
 [1.9.1]: https://github.com/gabrielmustiere/symfony-template/compare/v1.9.0...v1.9.1
 [1.9.0]: https://github.com/gabrielmustiere/symfony-template/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/gabrielmustiere/symfony-template/compare/v1.7.0...v1.8.0
